@@ -3,7 +3,6 @@
 🎓 4th-year Computer Science student @ Stevens Institute of Technology  
 💻 Interested in Software Engineering and Applied AI  
 🚀 Always learning and improving, one project at a time  
-🌟 Currently looking for internship opportunities to gain real-world experience
 
 If you have advice, opportunities, or just want to connect — feel free to reach out!
 
